@@ -1,5 +1,5 @@
 FROM alpine:3.22 AS graphics
-RUN apk add --no-cache imagemagick
+RUN apk add --no-cache imagemagick imagemagick-jpeg
 COPY site/assets/logo.jpg site/assets/cadena-medalla-oro.jpg /src/
 RUN mkdir /out && \
     magick /src/logo.jpg -resize 32x32 /out/favicon-32.png && \
